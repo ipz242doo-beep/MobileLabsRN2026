@@ -1,0 +1,15 @@
+{
+  "name": "lab5",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm --prefix lab-5-navigation run start",
+    "web": "npm --prefix lab-5-navigation run web",
+    "android": "npm --prefix lab-5-navigation run android",
+    "ios": "npm --prefix lab-5-navigation run ios",
+    "lint": "npm --prefix lab-5-navigation run lint",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true
+}
